@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Khushi Yadav • Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/master.css" />
+</head>
+<body class="theme-light">
+  <!-- ===== Top Nav ===== -->
+  <header class="nav">
+    <a class="brand" href="#home">Khushi<span>Yadav</span></a>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
+      <button id="menuToggle" class="hamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section id="home" class="hero section">
+    <div class="hero-inner reveal">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Khushi <span>Yadav</span></h1>
+      <h2 class="typing" aria-live="polite"></h2>
+      <p class="sub">I craft modern, responsive, and accessible web experiences.</p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">View My Work</a>
+        <a href="Khushi_Yadav_cv_2369.pdf" class="btn ghost" download>Download Resume</a>
+      </div>
+    </div>
+    <div class="bg-orb orb1"></div>
+    <div class="bg-orb orb2"></div>
+    <div class="bg-grid"></div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="about section">
+    <div class="container grid-2">
+      <div class="reveal">
+        <h3 class="section-title">About Me</h3>
+        <p>
+        Hi, I’m Khushi Yadav, a passionate learner and aspiring <strong>MERN Stack Developer.</strong> I enjoy building creative and user-friendly websites, focusing on clean design and smooth functionality. I have worked on projects like a <Strong>Netflix Clone</Strong>, a <strong>Yummy Food Website</strong>, and an <strong>F1 Streetwear Website</strong>. My goal is to keep improving my skills and become a professional full-stack developer.
+        </p>
+        <ul class="meta">
+          <li><span>Location:</span> India</li>
+          <li><span>Interests:</span> Frontend, UI/UX, Performance</li>
+          <li><span>Open to:</span> Internships & Junior Roles</li>
+        </ul>
+      </div>
+      <div class="about-card reveal">
+        <div class="avatar" aria-hidden="true">K</div>
+        <div class="about-stats">
+          <div><strong>5+</strong><span>Projects</span></div>
+          <div><strong>5+</strong><span>Tech Stacks</span></div>
+          <div><strong>100%</strong><span>Passion</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Skills ===== -->
+  <section id="skills" class="skills section">
+    <div class="container">
+      <h3 class="section-title">Skills</h3>
+      <div class="skills-grid">
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>HTML</span><span>Advanced</span>
+          </div>
+          <div class="bar"><span data-width="85"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>CSS</span><span>Advanced</span>
+          </div>
+          <div class="bar"><span data-width="85"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>JavaScript</span><span>Intermediate</span>
+          </div>
+          <div class="bar"><span data-width="80"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>React</span><span>Intermediate</span>
+          </div>
+          <div class="bar"><span data-width="75"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>Node.js</span><span>Intermediate</span>
+          </div>
+          <div class="bar"><span data-width="70"></span></div>
+        </div>
+        <div class="skill reveal">
+          <div class="skill-head">
+            <span>MongoDB</span><span>Intermediate</span>
+          </div>
+          <div class="bar"><span data-width="70"></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects" class="projects section">
+    <div class="container">
+      <h3 class="section-title">Projects</h3>
+      <div class="cards">
+        <!-- Card 1 -->
+        <article class="card reveal tilt">
+          <div class="card-media" style="--img:url('https://tse2.mm.bing.net/th/id/OIP.ygH_HKRZPDTi9EPfxnO1HwHaEK?pid=Api&P=0&h=180');"></div>
+          <div class="card-body">
+            <h4>Netflix Clone</h4>
+            <p>Responsive landing page with category rows, hover states, and trailer modal.</p>
+            <div class="card-actions">
+              <a href="https://khushiyadav05.github.io/Netflix-clone/" class="btn small">Live</a>
+              <a href="https://github.com/Khushiyadav05/Netflix-clone.git" class="btn small ghost">Code</a>
+            </div>
+          </div>
+        </article>
+        <!-- Card 2 -->
+        <article class="card reveal tilt">
+          <div class="card-media" style="--img:url('https://images.unsplash.com/photo-1512058564366-18510be2db19?q=80&w=1200&auto=format&fit=crop');"></div>
+          <div class="card-body">
+            <h4>Yummy Food</h4>
+            <p>Menu filter, cart interactions & micro-animations for a slick food ordering UI.</p>
+            <div class="card-actions">
+              <a href=" https://khushiyadav05.github.io/yummy-food/" class="btn small">Live</a>
+              <a href="https://github.com/Khushiyadav05/yummy-food.git" class="btn small ghost">Code</a>
+            </div>
+          </div>
+        </article>
+        <!-- Card 3 -->
+        <article class="card reveal tilt">
+          <div class="card-media" style="--img:url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1200&auto=format&fit=crop');"></div>
+          <div class="card-body">
+            <h4>Streetwear Store</h4>
+            <p>Product grid, detail view, and cart preview inspired by F1 streetwear aesthetics.</p>
+            <div class="card-actions">
+              <a href="https://khushiyadav05.github.io/F1-Streetwear/" class="btn small">Live</a>
+              <a href="https://github.com/Khushiyadav05/F1-Streetwear.git" class="btn small ghost">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="contact section">
+    <div class="container grid-2">
+      <div class="reveal">
+        <h3 class="section-title">Contact</h3>
+        <p>Have an opportunity or just want to say hi? I’d love to hear from you!</p>
+        <ul class="contact-meta">
+          <li><strong>Email:</strong>khushiyadav96301@gmail.com</li>
+          <li><strong>LinkedIn:</strong> <a href="https://linkedin.com/in/KhushiYadav05">Click Here</a></li>
+          <li><strong>GitHub:</strong><a href=" https://github.com/KhushiYadav05">Click Here</a></li>
+        </ul>
+      </div>
+      <form id="contactForm" class="card form-card reveal" novalidate>
+        <div class="field">
+          <label>Name</label>
+          <input type="text" name="name" placeholder="Your name" required />
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label>Email</label>
+          <input type="email" name="email" placeholder="you@domain.com" required />
+          <small class="error"></small>
+        </div>
+        <div class="field">
+          <label>Message</label>
+          <textarea name="message" rows="4" placeholder="Write your message..." required></textarea>
+          <small class="error"></small>
+        </div>
+        <button class="btn primary" type="submit">Send Message</button>
+        <p id="formStatus" role="status" class="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <p>© <span id="year"></span> Khushi Yadav • All Rights Reserved</p>
+  </footer>
+
+  <script src="./js/main.js"></script>
+</body>
+</html>
